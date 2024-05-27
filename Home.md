@@ -4,5 +4,5 @@ Welcome to the Lapis wiki!
 - Documentation about the features and the syntax of Lapis
 
 ## Contact info
-Telegram: @SwitchAxe
+Telegram: @SwitchAxe  
 Discord: @SwitchAxe
